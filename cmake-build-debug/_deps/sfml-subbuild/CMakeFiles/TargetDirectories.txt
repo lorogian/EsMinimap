@@ -1,0 +1,3 @@
+/home/lorogian/Downloads/E10_sfmlObserver_exercise_solution/E10_sfmlObserver_exercise_solution/cmake-build-debug/_deps/sfml-subbuild/CMakeFiles/sfml-populate.dir
+/home/lorogian/Downloads/E10_sfmlObserver_exercise_solution/E10_sfmlObserver_exercise_solution/cmake-build-debug/_deps/sfml-subbuild/CMakeFiles/edit_cache.dir
+/home/lorogian/Downloads/E10_sfmlObserver_exercise_solution/E10_sfmlObserver_exercise_solution/cmake-build-debug/_deps/sfml-subbuild/CMakeFiles/rebuild_cache.dir
